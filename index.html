@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Beginner Guide 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body { font-family: system-ui, sans-serif; }
+        .minecraft-font { font-family: 'Press Start 2P', system-ui; letter-spacing: 2px; }
+        .pixel-border { border-image: linear-gradient(to right, #10b981, #34d399) 1; }
+    </style>
+</head>
+<body class="bg-zinc-950 text-zinc-100 min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="bg-black border-b-4 border-emerald-500 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <i class="fas fa-pickaxe text-4xl text-emerald-400"></i>
+                <div>
+                    <h1 class="text-3xl font-bold minecraft-font text-emerald-400">MINECRAFT</h1>
+                    <p class="text-xs text-emerald-300 -mt-1">BEGINNER GUIDE 2026</p>
+                </div>
+            </div>
+            <div class="flex gap-8 text-lg font-medium">
+                <a href="#install" class="hover:text-emerald-400 transition">Install</a>
+                <a href="#firstday" class="hover:text-emerald-400 transition">First Day</a>
+                <a href="#tips" class="hover:text-emerald-400 transition">Live Tips</a>
+                <a href="#community" class="hover:text-emerald-400 transition">Community</a>
+            </div>
+            <a href="https://www.minecraft.net" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 px-6 py-3 rounded-2xl font-bold flex items-center gap-2 transition">
+                <i class="fas fa-download"></i> Download
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-b from-zinc-950 to-black py-28 border-b-4 border-emerald-500">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h1 class="text-6xl md:text-7xl font-black minecraft-font mb-6 tracking-widest">WELCOME TO THE BLOCKY WORLD</h1>
+            <p class="text-2xl text-emerald-300 max-w-2xl mx-auto">Your complete beginner guide to survive your first night and start building in Minecraft 2026</p>
+            <div class="mt-10">
+                <a href="#firstday" class="inline-block bg-white text-black px-10 py-5 rounded-3xl font-bold text-xl hover:scale-105 transition">Start Your Adventure →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 1. Install -->
+    <section id="install" class="max-w-7xl mx-auto px-6 py-20">
+        <h2 class="text-5xl font-bold text-center mb-16 text-emerald-400">1. How to Get Started</h2>
+        <div class="grid md:grid-cols-3 gap-10">
+            <div class="bg-zinc-900 p-10 rounded-3xl border border-emerald-500/30">
+                <h3 class="text-2xl font-bold mb-4">Choose Your Edition</h3>
+                <p class="text-zinc-400">• <strong>Java Edition</strong> — Best for mods & redstone<br>• <strong>Bedrock Edition</strong> — Mobile, Console, Cross-play</p>
+            </div>
+            <div class="bg-zinc-900 p-10 rounded-3xl border border-emerald-500/30">
+                <h3 class="text-2xl font-bold mb-4">Download & Install</h3>
+                <a href="https://www.minecraft.net/en-us/download" target="_blank" class="text-emerald-400 underline block">Official Minecraft Website</a>
+            </div>
+            <div class="bg-zinc-900 p-10 rounded-3xl border border-emerald-500/30">
+                <h3 class="text-2xl font-bold mb-4">Launch the Game</h3>
+                <p class="text-zinc-400">Create or log in with Microsoft account → Hit "Play"</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. First Day Survival -->
+    <section id="firstday" class="bg-black py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16 text-emerald-400">2. Survive Your First Day</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-8">
+                    <div class="bg-zinc-900 p-8 rounded-3xl">
+                        <h3 class="text-emerald-400 text-2xl mb-3">Step 1: Punch Trees</h3>
+                        <p>Get wood → Craft planks → Make Crafting Table and Wooden Tools</p>
+                    </div>
+                    <div class="bg-zinc-900 p-8 rounded-3xl">
+                        <h3 class="text-emerald-400 text-2xl mb-3">Step 2: Gather Food & Stone</h3>
+                        <p>Kill animals or eat apples. Mine stone with wooden pickaxe and upgrade tools.</p>
+                    </div>
+                </div>
+                <div class="bg-zinc-900 p-10 rounded-3xl">
+                    <h3 class="text-emerald-400 text-2xl mb-6">Golden Rule for Beginners</h3>
+                    <ul class="space-y-4 text-lg">
+                        <li class="flex gap-3"><span class="text-emerald-400">•</span> Never dig straight down</li>
+                        <li class="flex gap-3"><span class="text-emerald-400">•</span> Always carry torches</li>
+                        <li class="flex gap-3"><span class="text-emerald-400">•</span> Build a small shelter before sunset</li>
+                        <li class="flex gap-3"><span class="text-emerald-400">•</span> Make a bed as soon as possible</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Live Tips from Firebase -->
+    <section id="tips" class="max-w-7xl mx-auto px-6 py-20">
+        <h2 class="text-5xl font-bold text-center mb-16 text-emerald-400">3. Live Tips from Community Database</h2>
+        <div id="dynamic-content" class="space-y-8">
+            <p class="text-center text-zinc-400">Loading live tips...</p>
+        </div>
+    </section>
+
+    <!-- 4. Community Comments -->
+    <section id="community" class="bg-black py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-12 text-emerald-400">4. Community Comments & Tips</h2>
+            
+            <div id="comments-container" class="space-y-8 mb-16">
+                <p class="text-center text-zinc-400">Loading community tips...</p>
+            </div>
+
+            <div class="max-w-2xl mx-auto bg-zinc-900 rounded-3xl p-10">
+                <h3 class="text-2xl font-bold mb-6">Share Your Own Tip</h3>
+                <form id="comment-form" class="space-y-6">
+                    <input id="name" type="text" placeholder="Your Name (optional)" class="w-full bg-zinc-800 border border-zinc-700 rounded-2xl px-6 py-4">
+                    <textarea id="message" rows="5" placeholder="Example: Always bring a shield when exploring caves!" class="w-full bg-zinc-800 border border-zinc-700 rounded-3xl px-6 py-4"></textarea>
+                    <button type="submit" class="w-full bg-emerald-500 hover:bg-emerald-600 py-5 rounded-3xl font-bold text-xl transition">Submit Tip</button>
+                </form>
+                <p id="status" class="text-center mt-6"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 text-center text-zinc-500 border-t border-zinc-800">
+        <p>Minecraft Beginner Guide 2026 • Fresh & Modern Design</p>
+        <p class="text-xs mt-2">Built with ❤️ for new players • Powered by Firebase</p>
+    </footer>
+
+    <script>
+        const BACKEND_URL = 'https://YOUR-RENDER-URL.onrender.com';   // ← CHANGE THIS
+
+        async function loadDynamicTips() {
+            const container = document.getElementById('dynamic-content');
+            try {
+                const res = await fetch(`${BACKEND_URL}/api/sections`);
+                const tips = await res.json();
+                if (tips.length === 0) {
+                    container.innerHTML = '<p class="text-amber-400 text-center">No tips yet. Add some in Firebase Firestore → guide-sections</p>';
+                    return;
+                }
+                let html = '';
+                tips.forEach(t => {
+                    html += `<div class="bg-zinc-900 p-8 rounded-3xl"><h3 class="text-emerald-400 text-2xl mb-3">${t.title}</h3><p class="text-zinc-300">${t.content}</p></div>`;
+                });
+                container.innerHTML = html;
+            } catch(e) {
+                container.innerHTML = '<p class="text-red-400 text-center">Could not connect to backend. Check Render URL and redeploy.</p>';
+            }
+        }
+
+        async function loadComments() {
+            const container = document.getElementById('comments-container');
+            try {
+                const res = await fetch(`${BACKEND_URL}/api/comments`);
+                const comments = await res.json();
+                if (comments.length === 0) {
+                    container.innerHTML = '<p class="text-amber-400 text-center">No comments yet. Be the first!</p>';
+                    return;
+                }
+                let html = '';
+                comments.forEach(c => {
+                    html += `
+                        <div class="bg-zinc-900 p-8 rounded-3xl">
+                            <div class="flex justify-between">
+                                <strong class="text-emerald-400">${c.name || 'Anonymous'}</strong>
+                                <small>${new Date(c.timestamp).toLocaleDateString()}</small>
+                            </div>
+                            <p class="mt-4">${c.message}</p>
+                        </div>`;
+                });
+                container.innerHTML = html;
+            } catch(e) {
+                container.innerHTML = '<p class="text-red-400 text-center">Could not load comments.</p>';
+            }
+        }
+
+        document.getElementById('comment-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const name = document.getElementById('name').value.trim();
+            const message = document.getElementById('message').value.trim();
+            const status = document.getElementById('status');
+
+            if (!message) {
+                status.innerHTML = '<span class="text-red-400">Please write a tip!</span>';
+                return;
+            }
+
+            status.innerHTML = 'Saving...';
+            try {
+                const res = await fetch(`${BACKEND_URL}/api/comments`, {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({name: name || 'Anonymous', message})
+                });
+                if (res.ok) {
+                    status.innerHTML = '<span class="text-emerald-400">✅ Tip saved! Thank you.</span>';
+                    document.getElementById('comment-form').reset();
+                    loadComments();
+                }
+            } catch(e) {
+                status.innerHTML = '<span class="text-red-400">Cannot connect to server.</span>';
+            }
+        });
+
+        // Load everything on start
+        window.onload = () => {
+            loadDynamicTips();
+            loadComments();
+        };
+    </script>
+</body>
+</html>
